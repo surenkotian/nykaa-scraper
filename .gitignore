@@ -1,0 +1,6 @@
+# Excel files
+*.xlsx
+
+# ChromeDriver executables and archives
+chromedriver.exe
+chromedriver*.zip
